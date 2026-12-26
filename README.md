@@ -10,7 +10,7 @@ To conserve the **PDFShift API quota (50 PDFs/month)**, PDF generation is decoup
 
 ## Workflow Architecture
 
-![n8n Workflow Architecture](./Resume_Agent/Resume_Agent.png)
+![n8n Workflow Architecture](Resume_Agent.png)
 
 ---
 
